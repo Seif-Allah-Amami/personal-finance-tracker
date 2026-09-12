@@ -34,12 +34,9 @@ The project uses **Python, Pandas, Matplotlib, and CSV** to provide a simple com
 ```text
 personal-finance-tracker/
 │
-├── data/
-│   └── finance_data.csv
-│
+│── finance_data.csv
 ├── main.py
-├── data_manager.py
-├── finance_tracker.py
+├── data_entry.py
 ├── requirements.txt
 ├── .gitignore
 └── README.md
